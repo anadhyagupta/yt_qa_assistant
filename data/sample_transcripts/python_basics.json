@@ -1,0 +1,109 @@
+{
+  "_notice": "SAMPLE DATA written for offline testing. This is NOT a real YouTube transcript.",
+  "video_id": "sample_python_basics",
+  "title": "SAMPLE: Python Lists and Dictionaries",
+  "language": "en",
+  "source": "sample_file",
+  "segments": [
+    {
+      "start": 0,
+      "duration": 15,
+      "text": "Hi everyone, in this short lesson we will learn how Python lists and dictionaries work and when to use each one."
+    },
+    {
+      "start": 15,
+      "duration": 15,
+      "text": "A list is an ordered collection of items. You create one with square brackets, for example numbers equals one, two, three."
+    },
+    {
+      "start": 30,
+      "duration": 15,
+      "text": "Lists are mutable, which means you can change them after creation by adding, removing, or replacing items."
+    },
+    {
+      "start": 45,
+      "duration": 15,
+      "text": "To add an item to the end of a list, call the append method. To insert at a specific position, use the insert method."
+    },
+    {
+      "start": 60,
+      "duration": 15,
+      "text": "You access items by index, and indexing starts at zero, so the first element is at index zero."
+    },
+    {
+      "start": 75,
+      "duration": 15,
+      "text": "Negative indexes count from the end, so index minus one gives you the last element of the list."
+    },
+    {
+      "start": 90,
+      "duration": 15,
+      "text": "Slicing lets you take part of a list. The expression numbers, one colon three, returns the items at index one and two."
+    },
+    {
+      "start": 105,
+      "duration": 15,
+      "text": "A common way to loop over a list is a for loop. If you also need the index, wrap the list in the enumerate function."
+    },
+    {
+      "start": 120,
+      "duration": 15,
+      "text": "List comprehensions are a compact way to build a new list from an existing one, such as squaring every number in a single line."
+    },
+    {
+      "start": 135,
+      "duration": 15,
+      "text": "Now let's move on to dictionaries. A dictionary stores key value pairs, written with curly braces."
+    },
+    {
+      "start": 150,
+      "duration": 15,
+      "text": "You look up a value by its key, for example ages of alice, instead of using a numeric position."
+    },
+    {
+      "start": 165,
+      "duration": 15,
+      "text": "If a key is missing, square bracket lookup raises a KeyError. The get method returns none, or a default value you provide, instead."
+    },
+    {
+      "start": 180,
+      "duration": 15,
+      "text": "To add or update an entry, simply assign to the key. To delete one, use the del statement or the pop method."
+    },
+    {
+      "start": 195,
+      "duration": 15,
+      "text": "Dictionary keys must be hashable, so strings, numbers, and tuples work, but lists cannot be used as keys."
+    },
+    {
+      "start": 210,
+      "duration": 15,
+      "text": "You can loop over keys, values, or both at once by calling the items method inside a for loop."
+    },
+    {
+      "start": 225,
+      "duration": 15,
+      "text": "Since Python three point seven, dictionaries remember the order in which items were inserted."
+    },
+    {
+      "start": 240,
+      "duration": 15,
+      "text": "So when should you use which? Use a list when order and position matter, and a dictionary when you need fast lookup by name."
+    },
+    {
+      "start": 255,
+      "duration": 15,
+      "text": "A set is a third option. It stores unique values only, which is useful for removing duplicates from a list."
+    },
+    {
+      "start": 270,
+      "duration": 15,
+      "text": "For practice, try counting how many times each word appears in a sentence using a dictionary."
+    },
+    {
+      "start": 285,
+      "duration": 15,
+      "text": "That wraps up this lesson. In the next video we will look at functions. See you there."
+    }
+  ]
+}

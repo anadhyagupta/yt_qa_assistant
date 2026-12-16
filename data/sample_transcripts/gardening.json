@@ -1,0 +1,129 @@
+{
+  "_notice": "SAMPLE DATA written for offline testing. This is NOT a real YouTube transcript.",
+  "video_id": "sample_gardening",
+  "title": "SAMPLE: Beginner Tomato Growing in Containers",
+  "language": "en",
+  "source": "sample_file",
+  "segments": [
+    {
+      "start": 0,
+      "duration": 15,
+      "text": "Welcome to this beginner guide to growing tomatoes in containers. Today we cover soil, watering, sunlight, and common problems."
+    },
+    {
+      "start": 15,
+      "duration": 15,
+      "text": "First, choose a pot that is at least five gallons, or about twenty liters. Small pots dry out quickly and stress the roots."
+    },
+    {
+      "start": 30,
+      "duration": 15,
+      "text": "Make sure the pot has drainage holes at the bottom. Without drainage the roots sit in water and can rot within a few weeks."
+    },
+    {
+      "start": 45,
+      "duration": 15,
+      "text": "For soil, use a loose potting mix with compost. Avoid heavy garden clay because it compacts and blocks air from reaching the roots."
+    },
+    {
+      "start": 60,
+      "duration": 15,
+      "text": "Mix in a handful of perlite to improve drainage. A good mix should feel light and crumbly when you squeeze it."
+    },
+    {
+      "start": 75,
+      "duration": 15,
+      "text": "Tomato seedlings need plenty of light. Aim for at least six to eight hours of direct sunlight every day."
+    },
+    {
+      "start": 90,
+      "duration": 15,
+      "text": "If you grow indoors, place the plants near a south facing window or use a full spectrum grow light for about fourteen hours."
+    },
+    {
+      "start": 105,
+      "duration": 15,
+      "text": "Now let's talk about watering. Water deeply two or three times a week rather than a little every day."
+    },
+    {
+      "start": 120,
+      "duration": 15,
+      "text": "Push your finger two inches into the soil. If it feels dry at that depth, it is time to water."
+    },
+    {
+      "start": 135,
+      "duration": 15,
+      "text": "Always water at the base of the plant in the morning. Wet leaves overnight encourage fungal diseases like blight."
+    },
+    {
+      "start": 150,
+      "duration": 15,
+      "text": "Next is feeding. Start with a balanced fertilizer when you transplant, then switch to one higher in potassium once flowers appear."
+    },
+    {
+      "start": 165,
+      "duration": 15,
+      "text": "Too much nitrogen gives you big leafy plants but very few fruits, so read the label before you fertilize."
+    },
+    {
+      "start": 180,
+      "duration": 15,
+      "text": "Tomatoes also need support. Install a stake or a cage when you plant, not later, so you do not damage the roots."
+    },
+    {
+      "start": 195,
+      "duration": 15,
+      "text": "Tie the main stem loosely to the stake with soft cloth strips every ten inches as the plant grows taller."
+    },
+    {
+      "start": 210,
+      "duration": 15,
+      "text": "Pruning helps too. Pinch off the small shoots that grow between the main stem and a branch, called suckers, on indeterminate varieties."
+    },
+    {
+      "start": 225,
+      "duration": 15,
+      "text": "Indeterminate types keep growing all season, while determinate types stay bushy and ripen most of their fruit at once."
+    },
+    {
+      "start": 240,
+      "duration": 15,
+      "text": "Let's cover common problems. Yellow lower leaves often mean overwatering or a nitrogen shortage."
+    },
+    {
+      "start": 255,
+      "duration": 15,
+      "text": "Dark sunken patches on the bottom of the fruit are blossom end rot, which is usually caused by uneven watering and low calcium."
+    },
+    {
+      "start": 270,
+      "duration": 15,
+      "text": "Small holes in leaves and green caterpillars point to hornworms. Pick them off by hand in the early evening."
+    },
+    {
+      "start": 285,
+      "duration": 15,
+      "text": "If you see white powdery spots, remove the affected leaves and improve air flow around the plant."
+    },
+    {
+      "start": 300,
+      "duration": 15,
+      "text": "Harvest tomatoes when they are fully colored and slightly soft to the touch. They should come off the vine with a gentle twist."
+    },
+    {
+      "start": 315,
+      "duration": 15,
+      "text": "Do not store ripe tomatoes in the refrigerator because the cold dulls their flavor and makes the texture mealy."
+    },
+    {
+      "start": 330,
+      "duration": 15,
+      "text": "Keep them on a counter out of direct sun and eat them within a few days."
+    },
+    {
+      "start": 345,
+      "duration": 15,
+      "text": "That is everything for this guide. Thanks for watching, and happy growing."
+    }
+  ]
+}

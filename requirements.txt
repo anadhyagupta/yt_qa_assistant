@@ -1,0 +1,10 @@
+streamlit>=1.35
+youtube-transcript-api>=1.0.0
+rank-bm25>=0.2.2
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+numpy>=1.26
+requests>=2.31
+yt-dlp>=2024.8.6
+faster-whisper>=1.0.3
+pytest>=8.0

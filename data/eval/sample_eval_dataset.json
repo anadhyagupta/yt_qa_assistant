@@ -1,0 +1,403 @@
+{
+  "dataset_name": "SAMPLE evaluation dataset (tiny, hand-written, for pipeline testing only)",
+  "is_sample_data": true,
+  "notice": "Both transcripts and all questions/labels were written by the project author for smoke-testing. They are NOT real YouTube data and far too small to support research claims. Replace them with your own annotated videos for real evaluation.",
+  "videos": [
+    {
+      "video_id": "sample_gardening",
+      "transcript_file": "data/sample_transcripts/gardening.json"
+    },
+    {
+      "video_id": "sample_python_basics",
+      "transcript_file": "data/sample_transcripts/python_basics.json"
+    }
+  ],
+  "questions": [
+    {
+      "id": "g01",
+      "video_id": "sample_gardening",
+      "question": "How big should the pot be for container tomatoes?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 15,
+          "end": 30
+        }
+      ]
+    },
+    {
+      "id": "g02",
+      "video_id": "sample_gardening",
+      "question": "Why does the pot need drainage holes?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 30,
+          "end": 45
+        }
+      ]
+    },
+    {
+      "id": "g03",
+      "video_id": "sample_gardening",
+      "question": "What kind of soil should I use?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 45,
+          "end": 75
+        }
+      ]
+    },
+    {
+      "id": "g04",
+      "video_id": "sample_gardening",
+      "question": "How many hours of sunlight do tomato plants need?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 75,
+          "end": 90
+        }
+      ]
+    },
+    {
+      "id": "g05",
+      "video_id": "sample_gardening",
+      "question": "How can I grow tomatoes indoors with a grow light?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 90,
+          "end": 105
+        }
+      ]
+    },
+    {
+      "id": "g06",
+      "video_id": "sample_gardening",
+      "question": "How often should I water the plants?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 105,
+          "end": 120
+        }
+      ]
+    },
+    {
+      "id": "g07",
+      "video_id": "sample_gardening",
+      "question": "How do I know when the soil is dry enough to water?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 120,
+          "end": 135
+        }
+      ]
+    },
+    {
+      "id": "g08",
+      "video_id": "sample_gardening",
+      "question": "Why should I avoid wet leaves overnight?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 135,
+          "end": 150
+        }
+      ]
+    },
+    {
+      "id": "g09",
+      "video_id": "sample_gardening",
+      "question": "Which fertilizer should I switch to once flowers appear?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 150,
+          "end": 165
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "video_id": "sample_gardening",
+      "question": "What happens if I give the plants too much nitrogen?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 165,
+          "end": 180
+        }
+      ]
+    },
+    {
+      "id": "g11",
+      "video_id": "sample_gardening",
+      "question": "When should I install a stake or cage?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 180,
+          "end": 195
+        }
+      ]
+    },
+    {
+      "id": "g12",
+      "video_id": "sample_gardening",
+      "question": "What are suckers and should I pinch them off?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 210,
+          "end": 225
+        }
+      ]
+    },
+    {
+      "id": "g13",
+      "video_id": "sample_gardening",
+      "question": "What is the difference between determinate and indeterminate tomatoes?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 225,
+          "end": 240
+        }
+      ]
+    },
+    {
+      "id": "g14",
+      "video_id": "sample_gardening",
+      "question": "What causes blossom end rot?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 255,
+          "end": 270
+        }
+      ]
+    },
+    {
+      "id": "g15",
+      "video_id": "sample_gardening",
+      "question": "What problems can affect the leaves of tomato plants?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 240,
+          "end": 255
+        },
+        {
+          "start": 270,
+          "end": 285
+        },
+        {
+          "start": 285,
+          "end": 300
+        }
+      ]
+    },
+    {
+      "id": "g16",
+      "video_id": "sample_gardening",
+      "question": "Should ripe tomatoes be kept in the refrigerator?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 315,
+          "end": 330
+        }
+      ]
+    },
+    {
+      "id": "p01",
+      "video_id": "sample_python_basics",
+      "question": "How do I add an item to the end of a list?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 45,
+          "end": 60
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "video_id": "sample_python_basics",
+      "question": "What index is the first element of a list?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 60,
+          "end": 75
+        }
+      ]
+    },
+    {
+      "id": "p03",
+      "video_id": "sample_python_basics",
+      "question": "How do I get the last element of a list?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 75,
+          "end": 90
+        }
+      ]
+    },
+    {
+      "id": "p04",
+      "video_id": "sample_python_basics",
+      "question": "How does slicing work?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 90,
+          "end": 105
+        }
+      ]
+    },
+    {
+      "id": "p05",
+      "video_id": "sample_python_basics",
+      "question": "How can I loop over a list and also get the index?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 105,
+          "end": 120
+        }
+      ]
+    },
+    {
+      "id": "p06",
+      "video_id": "sample_python_basics",
+      "question": "What is a list comprehension?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 120,
+          "end": 135
+        }
+      ]
+    },
+    {
+      "id": "p07",
+      "video_id": "sample_python_basics",
+      "question": "What happens when a dictionary key is missing?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 165,
+          "end": 180
+        }
+      ]
+    },
+    {
+      "id": "p08",
+      "video_id": "sample_python_basics",
+      "question": "Which types can be used as dictionary keys?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 195,
+          "end": 210
+        }
+      ]
+    },
+    {
+      "id": "p09",
+      "video_id": "sample_python_basics",
+      "question": "How do I loop over both keys and values in a dictionary?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 210,
+          "end": 225
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "video_id": "sample_python_basics",
+      "question": "Do dictionaries keep insertion order?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 225,
+          "end": 240
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "video_id": "sample_python_basics",
+      "question": "When should I use a list instead of a dictionary?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 240,
+          "end": 255
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "video_id": "sample_python_basics",
+      "question": "How can I remove duplicates from a list?",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 255,
+          "end": 270
+        }
+      ]
+    },
+    {
+      "id": "gu1",
+      "video_id": "sample_gardening",
+      "question": "What is the best tomato variety for hot climates?",
+      "answerable": false,
+      "relevant_spans": []
+    },
+    {
+      "id": "gu2",
+      "video_id": "sample_gardening",
+      "question": "Which brand of fertilizer is recommended?",
+      "answerable": false,
+      "relevant_spans": []
+    },
+    {
+      "id": "gu3",
+      "video_id": "sample_gardening",
+      "question": "How much does a greenhouse cost?",
+      "answerable": false,
+      "relevant_spans": []
+    },
+    {
+      "id": "pu1",
+      "video_id": "sample_python_basics",
+      "question": "How do I read a file in Python?",
+      "answerable": false,
+      "relevant_spans": []
+    },
+    {
+      "id": "pu2",
+      "video_id": "sample_python_basics",
+      "question": "What is the favorite programming language of the presenter?",
+      "answerable": false,
+      "relevant_spans": []
+    },
+    {
+      "id": "pu3",
+      "video_id": "sample_python_basics",
+      "question": "How do I install Python on Windows?",
+      "answerable": false,
+      "relevant_spans": []
+    }
+  ]
+}

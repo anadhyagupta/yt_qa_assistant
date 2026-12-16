@@ -1,0 +1,206 @@
+{
+  "dataset_name": "SAMPLE cross-language dataset (English + Hindi questions on a Hindi transcript; tiny, hand-written)",
+  "is_sample_data": true,
+  "notice": "Hand-written for pipeline testing only. NOT real YouTube data; far too small for research claims. Run with --embedding-model multilingual to test cross-language retrieval.",
+  "videos": [
+    {
+      "video_id": "sample_gardening_hi",
+      "transcript_file": "data/sample_transcripts/gardening_hindi.json"
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "video_id": "sample_gardening_hi",
+      "question": "What size pot should I use for growing tomatoes?",
+      "question_language": "en",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 15,
+          "end": 30
+        }
+      ]
+    },
+    {
+      "id": "h02",
+      "video_id": "sample_gardening_hi",
+      "question": "Why does the pot need drainage holes?",
+      "question_language": "en",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 30,
+          "end": 45
+        }
+      ]
+    },
+    {
+      "id": "h03",
+      "video_id": "sample_gardening_hi",
+      "question": "What kind of soil mixture is recommended?",
+      "question_language": "en",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 45,
+          "end": 60
+        }
+      ]
+    },
+    {
+      "id": "h04",
+      "video_id": "sample_gardening_hi",
+      "question": "How much sunlight do tomato plants need?",
+      "question_language": "en",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 60,
+          "end": 75
+        }
+      ]
+    },
+    {
+      "id": "h05",
+      "video_id": "sample_gardening_hi",
+      "question": "How often should I water and how can I check the soil?",
+      "question_language": "en",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 75,
+          "end": 90
+        }
+      ]
+    },
+    {
+      "id": "h06",
+      "video_id": "sample_gardening_hi",
+      "question": "When and where should I water to avoid fungal disease?",
+      "question_language": "en",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 90,
+          "end": 105
+        }
+      ]
+    },
+    {
+      "id": "h07",
+      "video_id": "sample_gardening_hi",
+      "question": "What fertilizer should I use when flowers appear?",
+      "question_language": "en",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 105,
+          "end": 120
+        }
+      ]
+    },
+    {
+      "id": "h08",
+      "video_id": "sample_gardening_hi",
+      "question": "When should I put in a stake or cage?",
+      "question_language": "en",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 120,
+          "end": 135
+        }
+      ]
+    },
+    {
+      "id": "h09",
+      "video_id": "sample_gardening_hi",
+      "question": "What do yellow lower leaves mean?",
+      "question_language": "en",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 135,
+          "end": 150
+        }
+      ]
+    },
+    {
+      "id": "h10",
+      "video_id": "sample_gardening_hi",
+      "question": "What causes dark spots at the bottom of the fruit?",
+      "question_language": "en",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 150,
+          "end": 165
+        }
+      ]
+    },
+    {
+      "id": "h11",
+      "video_id": "sample_gardening_hi",
+      "question": "Should ripe tomatoes be kept in the fridge?",
+      "question_language": "en",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 165,
+          "end": 180
+        }
+      ]
+    },
+    {
+      "id": "h12",
+      "video_id": "sample_gardening_hi",
+      "question": "गमले में छेद क्यों ज़रूरी हैं?",
+      "question_language": "hi",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 30,
+          "end": 45
+        }
+      ]
+    },
+    {
+      "id": "h13",
+      "video_id": "sample_gardening_hi",
+      "question": "टमाटर को फ्रिज में क्यों नहीं रखना चाहिए?",
+      "question_language": "hi",
+      "answerable": true,
+      "relevant_spans": [
+        {
+          "start": 165,
+          "end": 180
+        }
+      ]
+    },
+    {
+      "id": "hu1",
+      "video_id": "sample_gardening_hi",
+      "question": "How much does a greenhouse cost?",
+      "question_language": "en",
+      "answerable": false,
+      "relevant_spans": []
+    },
+    {
+      "id": "hu2",
+      "video_id": "sample_gardening_hi",
+      "question": "Which tomato variety grows best in hot climates?",
+      "question_language": "en",
+      "answerable": false,
+      "relevant_spans": []
+    },
+    {
+      "id": "hu3",
+      "video_id": "sample_gardening_hi",
+      "question": "ग्रीनहाउस बनाने में कितना खर्च आता है?",
+      "question_language": "hi",
+      "answerable": false,
+      "relevant_spans": []
+    }
+  ]
+}
